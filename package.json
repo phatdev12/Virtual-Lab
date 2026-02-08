@@ -1,0 +1,27 @@
+{
+  "name": "kyonggi-univeristy-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node visual.build.js",
+    "start": "node visual.build.js && electron ./dist/main.js",
+    "dev": "node visual.build.js --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.3",
+  "dependencies": {
+    "@types/node": "^25.2.2",
+    "@types/p5": "^1.7.7",
+    "electron": "^40.2.1",
+    "python-shell": "^5.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.3",
+    "esbuild-copy-static-files": "^0.1.0"
+  }
+}
